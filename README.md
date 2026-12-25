@@ -7,7 +7,7 @@
 <tr border="none">
 <td width="50%" align="left">
   
-- I’m currently is a software engineer at ???
+- Currently software engineer at ???
   
 - life long learner 
 
